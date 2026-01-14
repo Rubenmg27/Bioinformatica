@@ -1,0 +1,90 @@
+
+
+IMPORTANT WARNING: Sequences hCoV-19/Spain/GA-CHUVI-51507735/2020|EPI_ISL_16579906|2020-12-19 and hCoV-19/Spain/GA-CHUVI-19102484/2020|EPI_ISL_16579918|2020-12-16 are exactly identical
+
+
+IMPORTANT WARNING: Sequences hCoV-19/Spain/GA-CHUVI-19094040/2020|EPI_ISL_16579911|2020-12-17 and hCoV-19/Spain/GA-CHUVI-33634605/2020|EPI_ISL_16579972|2020-12-20 are exactly identical
+
+
+IMPORTANT WARNING: Sequences hCoV-19/Spain/GA-CHUVI-19119323/2020|EPI_ISL_16579957|2020-12-25 and hCoV-19/Spain/GA-CHUVI-19990833/2020|EPI_ISL_16579960|2020-12-26 are exactly identical
+
+IMPORTANT WARNING
+Found 3 sequences that are exactly identical to other sequences in the alignment.
+Normally they should be excluded from the analysis.
+
+Just in case you might need it, an alignment file with 
+sequence duplicates removed is printed to file ../aligment_2024.fasta.reduced
+
+
+Using BFGS method to optimize GTR rate parameters, to disable this specify "--no-bfgs" 
+
+
+
+This is RAxML version 8.2.12 released by Alexandros Stamatakis on May 2018.
+
+With greatly appreciated code contributions by:
+Andre Aberer      (HITS)
+Simon Berger      (HITS)
+Alexey Kozlov     (HITS)
+Kassian Kobert    (HITS)
+David Dao         (KIT and HITS)
+Sarah Lutteropp   (KIT and HITS)
+Nick Pattengale   (Sandia)
+Wayne Pfeiffer    (SDSC)
+Akifumi S. Tanabe (NRIFS)
+Charlie Taylor    (UF)
+
+
+Alignment has 857 distinct alignment patterns
+
+Proportion of gaps and completely undetermined characters in this alignment: 0.65%
+
+RAxML rapid hill-climbing mode
+
+Using 1 distinct models/data partitions with joint branch length optimization
+
+
+Executing 1 inferences on the original alignment using 1 distinct randomized MP trees
+
+All free model parameters will be estimated by RAxML
+ML estimate of 25 per site rate categories
+
+Likelihood of final tree will be evaluated and optimized under GAMMA
+
+GAMMA Model parameters will be estimated up to an accuracy of 0.1000000000 Log Likelihood units
+
+Partition: 0
+Alignment Patterns: 857
+Name: No Name Provided
+DataType: DNA
+Substitution Matrix: GTR
+
+
+
+
+RAxML was called as follows:
+
+./raxmlHPC-AVX -s ../aligment_2024.fasta -n tree_2024.nwk -m GTRCAT -p 12345 
+
+
+Partition: 0 with name: No Name Provided
+Base frequencies: 0.299 0.183 0.196 0.322 
+
+Inference[0]: Time 24.245556 CAT-based likelihood -44719.292357, best rearrangement setting 10
+alpha[0]: 1.000000 rates[0] ac ag at cg ct gt: 0.368587 1.494662 0.230159 0.284240 4.287538 1.000000 
+
+
+Conducting final model optimizations on all 1 trees under GAMMA-based models ....
+
+Inference[0] final GAMMA-based Likelihood: -47276.753335 tree written to file /home/ruben/bioinfo/practica5/standard-RAxML-master/RAxML_result.tree_2024.nwk
+
+
+Starting final GAMMA-based thorough Optimization on tree 0 likelihood -47276.753335 .... 
+
+Final GAMMA-based Score of best tree -47275.949093
+
+Program execution info written to /home/ruben/bioinfo/practica5/standard-RAxML-master/RAxML_info.tree_2024.nwk
+Best-scoring ML tree written to: /home/ruben/bioinfo/practica5/standard-RAxML-master/RAxML_bestTree.tree_2024.nwk
+
+Overall execution time: 56.670054 secs or 0.015742 hours or 0.000656 days
+
